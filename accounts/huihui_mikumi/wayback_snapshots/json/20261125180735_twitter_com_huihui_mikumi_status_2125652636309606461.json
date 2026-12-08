@@ -1,0 +1,308 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125524278770892800"
+      ],
+      "media_source_tweet_id": [
+        "2125524307673747616"
+      ]
+    },
+    "author_id": "1598557374046179328",
+    "conversation_id": "2125652636309606461",
+    "created_at": "2026-11-25T18:07:35.000Z",
+    "display_text_range": [
+      0,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T19:07:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125652636309606461"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2120509008029310976",
+          "start": 3,
+          "username": "bghtmqwq"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/c1S9YPnbNh",
+          "end": 47,
+          "expanded_url": "https://x.com/bghtmqwq/status/2125524307673747616/photo/1",
+          "media_key": "3_2125524278770892800",
+          "start": 24,
+          "url": "https://t.co/c1S9YPnbNh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125652636309606461",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125524278770892800"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125524307673747616",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @bghtmqwq: 先补一个重要的信息 https://t.co/c1S9YPnbNh"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 768,
+        "media_key": "3_2125524278770892800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX9hEe2bgAAUn69.png",
+        "width": 679
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125524278770892800"
+          ],
+          "media_source_tweet_id": [
+            "2125524307673747616"
+          ]
+        },
+        "author_id": "1598557374046179328",
+        "conversation_id": "2125652636309606461",
+        "created_at": "2026-11-25T18:07:35.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T19:07:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125652636309606461"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2120509008029310976",
+              "start": 3,
+              "username": "bghtmqwq"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/c1S9YPnbNh",
+              "end": 47,
+              "expanded_url": "https://x.com/bghtmqwq/status/2125524307673747616/photo/1",
+              "media_key": "3_2125524278770892800",
+              "start": 24,
+              "url": "https://t.co/c1S9YPnbNh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125652636309606461",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125524278770892800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125524307673747616",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @bghtmqwq: 先补一个重要的信息 https://t.co/c1S9YPnbNh"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125524278770892800"
+          ]
+        },
+        "author_id": "2120509008029310976",
+        "conversation_id": "2125524307673747616",
+        "created_at": "2026-11-25T09:37:39.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T10:37:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125524307673747616"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/c1S9YPnbNh",
+              "end": 33,
+              "expanded_url": "https://x.com/bghtmqwq/status/2125524307673747616/photo/1",
+              "media_key": "3_2125524278770892800",
+              "start": 10,
+              "url": "https://t.co/c1S9YPnbNh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125524307673747616",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125524278770892800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 2117,
+          "like_count": 39,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "先补一个重要的信息 https://t.co/c1S9YPnbNh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-12-02T05:59:21.000Z",
+        "description": "同类互fo\n买糖🍬/药物咨询🍥/扩列\nTG消息秒回：https://t.co/mhMUnF6GNe\n微信：admin22334\nqq:1621320515\n21|心理委员|依存症|mtf|xyn|二次元|特别粘人|不可以欺负我|特别害羞|杂鱼|腹黑|病娇|缺爱|抖M/S|重抑\n老婆@ChiAki1000zm",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 154,
+                "start": 141,
+                "username": "ChiAki1000zm"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/mikumi_huihui",
+                "end": 49,
+                "expanded_url": "http://t.me/mikumi_huihui",
+                "start": 26,
+                "url": "https://t.co/mhMUnF6GNe"
+              }
+            ]
+          }
+        },
+        "id": "1598557374046179328",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125652636309606461",
+        "name": "惠惠🍥🏳️‍⚧️（中二病也要mtf）(糖商)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1598557374046179328/1773134277",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038850222680633345/r8zG5Gc1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2471,
+          "following_count": 1169,
+          "like_count": 1991,
+          "listed_count": 1,
+          "media_count": 371,
+          "tweet_count": 3463
+        },
+        "url": "",
+        "username": "huihui_mikumi",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-11T13:30:52.000Z",
+        "description": "📖🖥 大一计算机 /  🍰**.** /  🧊🔥 冰棍必须是烫的！/  🍥 断续含糖  / 🏳‍⚧🏳️‍🌈  无性别or跨女同 / 🦋 INFP-A  /   Ⓐ☭ 无政府共产主义   /   🪨登越无人见闻顶，重置五岳三山名",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "space.bilibili.com/37475756938387…",
+                "end": 23,
+                "expanded_url": "https://space.bilibili.com/3747575693838729",
+                "start": 0,
+                "url": "https://t.co/ZQsVAGHFkG"
+              }
+            ]
+          }
+        },
+        "id": "2120509008029310976",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125637241582260333",
+        "name": "冰棍好烫喵qwq🍥🧊🍔🍟🍜🍣🍙🍧🍮🍩☕️💊🤤",
+        "pinned_tweet_id": "2122702352524390671",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2120509008029310976/1794749329",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120509702765461504/KwmllmSk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1526,
+          "following_count": 160,
+          "like_count": 2994,
+          "listed_count": 1,
+          "media_count": 93,
+          "tweet_count": 1159
+        },
+        "url": "https://t.co/ZQsVAGHFkG",
+        "username": "bghtmqwq",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
